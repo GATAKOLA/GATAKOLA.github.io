@@ -581,8 +581,23 @@ footer {
 
 .event-gallery {
   display: grid;
+  gap: 14px;
+}
+
+.event-gallery-row {
+  display: grid;
   grid-template-columns: 1.5fr .62fr;
   gap: 14px;
+  align-items: start;
+}
+
+.event-gallery-row-new {
+  grid-template-columns: minmax(0, 16fr) minmax(0, 9fr);
+}
+
+.event-gallery-row-new img {
+  aspect-ratio: auto;
+  height: auto;
 }
 
 .event-wide img {
@@ -724,12 +739,13 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .event-gallery {
+  .event-gallery-row {
     grid-template-columns: 1fr;
   }
 
   .event-portrait {
-    display: none;
+    width: min(100%, 340px);
+    justify-self: center;
   }
 }
 

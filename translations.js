@@ -108,6 +108,8 @@ Spherebound, Море|Spherebound: sea
 Открыть Spherebound в Steam →|View Spherebound on Steam →
 Посетитель играет в Spherebound на Nordic Game 2026|An attendee plays Spherebound at Nordic Game 2026
 Spherebound на Nordic Game 2026|Spherebound at Nordic Game 2026
+Групповое фото у стенда Молдовы на Nordic Game 2026|Group photo at the Moldova booth at Nordic Game 2026
+Демонстрация игры посетителям выставки Nordic Game 2026|Demonstrating the game to attendees at Nordic Game 2026
 ССЫЛКИ|LINKS
 Контакты и профиль|Contact and profiles
 УЧЕБНЫЙ КОМАНДНЫЙ ПРОЕКТ|STUDENT TEAM PROJECT
