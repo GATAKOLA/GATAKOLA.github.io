@@ -894,6 +894,111 @@ body.lightbox-open {
   outline-offset: 3px;
 }
 
+.topbar {
+  gap: 12px;
+}
+
+.topbar nav {
+  margin-left: auto;
+  gap: clamp(10px, 1.6vw, 24px);
+}
+
+.language-switcher {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.language-switcher button {
+  min-width: 40px;
+  min-height: 36px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: var(--muted);
+  background: transparent;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.language-switcher button[aria-pressed="true"],
+.language-switcher button:hover {
+  border-color: var(--line);
+  background: var(--surface2);
+  color: var(--text);
+}
+
+.language-dialog {
+  width: min(calc(100% - 32px), 440px);
+  padding: clamp(20px, 5vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 24px 80px #0009;
+}
+
+.language-dialog::backdrop {
+  background: #0b0d16cf;
+  backdrop-filter: blur(7px);
+}
+
+.language-dialog h2 {
+  font-size: clamp(1.55rem, 6vw, 2.2rem);
+}
+
+.language-dialog p {
+  margin: 10px 0 22px;
+  color: var(--muted);
+}
+
+.language-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.language-options .button {
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: #252b3b;
+  border-color: #535e75;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.language-options .button span {
+  color: #dee3ef;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.language-options .button:hover,
+.language-options .button:focus-visible {
+  background: #39345c;
+  border-color: var(--accent2);
+  color: #ffffff;
+}
+
+.language-options .button:hover span,
+.language-options .button:focus-visible span {
+  color: #ffffff;
+}
+
+.language-dialog button:focus-visible,
+.language-switcher button:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 2px;
+}
+
 @media (max-width: 600px) {
 
   .image-lightbox {
